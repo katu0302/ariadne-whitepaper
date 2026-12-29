@@ -1,0 +1,18 @@
+title: "統治型GraphRAG基盤 Ariadne 技術ホワイトペーパー v23.0"
+summary: "「消さない・混ざらない・説明できる」時間軸GraphRAG、夜間18タスク自律監査（Night Crawler）、ゼロトラスト三層物理遮断、Docker隔離サンドボックス＆動的MCP連携までを完全網羅したAriadne公式技術書（v23.0公開決定版・無料）。"
+topics: ["graphrag", "rag", "ai", "llm", "neo4j"]
+published: false
+price: 0
+chapters:
+  - 00-prologue
+  - 01-executive-summary
+  - 02-philosophy
+  - 03-knowledge-decay
+  - 04-reasoning-engine
+  - 05-hybrid-security
+  - 06-xai-observability
+  - 07-deployment
+  - 08-agentic-execution
+  - 09-night-crawler
+  - 10-use-cases
+  - 11-comparison-appendix
